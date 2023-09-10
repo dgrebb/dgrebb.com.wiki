@@ -1,7 +1,9 @@
 [![A circuit board with plants and flowers growing from its silicon.](images/home/banner.jpg)](https://www.dgrebb.com)
 
 <!-- omit in toc -->
-# Documentation and Such
+# Welcome
+
+Here, you may find information about processes, design, implementation, and current state of [dgrebb.com](https://www.dgrebb.com).
 
 - [Technology](#technology)
 
