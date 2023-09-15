@@ -21,6 +21,7 @@ The full stack behind dgrebb.com consists of:
   - [Lighthouse](#lighthouse)
 - [Secrets Management](#secrets-management)
   - [Pass](#pass)
+- [Thank Youse and Shoutouts](#thank-youse-and-shoutouts)
 
 
 ## AWS
@@ -58,3 +59,13 @@ The full stack behind dgrebb.com consists of:
 ## Secrets Management
 
 ### Pass
+
+## Thank Youse and Shoutouts
+
+- BackstopJS / @[Garris](https://github.com/garris)
+- The Strapi Community
+- The Svelte Community
+- [Josh W. Comeau](https://www.joshwcomeau.com/) | [Shadow Palette](https://www.joshwcomeau.com/shadow-palette/)
+- [Bennett Feely](https://bennettfeely.com/) | [Starry Sky with layered SVG + CSS Animation](https://codepen.io/bennettfeely/pen/vYLmYJz)
+- [Iconify](https://icon-sets.iconify.design/)
+- [Cloud Posse](https://github.com/cloudposse)
